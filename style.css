@@ -1,0 +1,47 @@
+img{
+    width: 300px;
+}
+body{
+    margin:0;
+    text-align: center;
+    font-family:'Arial';
+    background: black;
+    color: gold;
+}
+
+h1{
+    font-family: 'Georgia';
+    font-size:3rem;
+}
+
+p{
+    font-family: 'Times New Roman';
+    font-size: 1.5rem;
+}
+
+.box{
+    width: 300px;
+    margin:25px auto;
+    border: 2px solid gold;
+    border-radius:10px;
+}
+
+h2{
+    font-size:2.2rem;
+    font-family:'Times New Roman'
+    margin-top: 0;
+    text-decoration: underline;
+}
+
+li{
+    list-style-type: none;
+    font-size: 1.2rem;
+}
+.row{
+    display: flex;
+    justify-content: center;
+}
+.members-row{
+    display:flex;
+    justify-content: center;
+}
